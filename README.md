@@ -42,6 +42,4 @@ The device-level component of this research, specifically the continuous trust s
 
 ## Contact
 
-Phinehas Narh Tetteh
 phinehastettehnarh@gmail.com
-[LinkedIn](https://www.linkedin.com/in/phinehas-narh-49310728b)
